@@ -1,0 +1,2 @@
+# Emerging-Technology-Adoption-Innovation-Research-Analytics
+Emerging Technology Adoption &amp; Innovation Research Analytics platform analyzing AI, cloud, database, and programming language trends using global developer survey data. Applies NLP, innovation scoring, sentiment analysis, and visualization techniques to identify technology adoption patterns, market shifts, and emerging opportunities.
